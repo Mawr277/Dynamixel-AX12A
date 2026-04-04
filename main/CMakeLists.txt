@@ -1,2 +1,3 @@
-idf_component_register(SRCS "AX12A.c" "main.c"
-                    INCLUDE_DIRS ".")
+idf_component_register(SRCS "main.c"
+                       INCLUDE_DIRS "."
+                       PRIV_REQUIRES ax12a)
