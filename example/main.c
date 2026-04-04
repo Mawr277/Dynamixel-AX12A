@@ -12,8 +12,8 @@
 #define RX_PIN              9
 #define DIR_PIN             10
 // Michał -> DIR_PIN to pin do sterowania kierunkiem transmisji, wymagany do half-duplex. 
-// Gdy DIR_PIN ma wysoki stan = tryb nadawania
-// Gdy DIR_PIN ma niski stan = tryb odbioru
+// Gdy DIR_PIN ma wysoki stan = tryb NADAWANIA
+// Gdy DIR_PIN ma niski stan = tryb ODBIORU
 #define UART_BAUD_RATE      1000000
 // Michał -> Baud rate dla serw Dynamixel AX-12A wynosi od 7,843 kbps do 1Mbps. 
 // Czemu był ustawiony na 115200?

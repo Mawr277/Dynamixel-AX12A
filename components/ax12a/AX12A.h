@@ -1,8 +1,19 @@
+#ifndef AX12A_H
+#define AX12A_H
+
+#include <stdint.h>
+#include <stddef.h>
+
+/*
 #include <stdio.h>
 #include "freertos/FreeRTOS.h"
 
+Michał -> Po co nam w AX12A.h freertos? 
+To jest tylko nagłówek, nie powinno się tu umieszczać kodu specyficznego dla FreeRTOS.
+*/
+
 typedef enum {
-    // EEPROM addresses
+    // adresy EEPROM
     MODEL_NUMBER        = 0x00,
     FIRMWARE_VERSION    = 0x02,
     ID                  = 0x03,
@@ -20,7 +31,7 @@ typedef enum {
 } ax12a_eeprom_addr;
 
 typedef enum {
-    // RAM addresses
+    // adresy RAM
     TORQUE_ENABLE           = 0x18,
     LED_STATUS              = 0x19,
     CW_COMPLIANCE_MARGIN    = 0x1A,
@@ -42,6 +53,7 @@ typedef enum {
 } ax12a_ram_addr;
 
 typedef enum {
+    // instrukcje
     PING          = 0x01,
     READ          = 0x02,
     WRITE         = 0x03,
@@ -58,5 +70,6 @@ void createPacket(uint8_t packet[],
                 ax12a_instruction instruction, 
                 uint8_t params[],
                 uint8_t paramNum);
-// add packets function to controll multiple servos
+// Deklaracja funkcji budowania pakietu
 
+#endif /* AX12A_H */
