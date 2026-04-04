@@ -72,4 +72,4 @@ void createPacket(uint8_t packet[],
                 uint8_t paramNum);
 // Deklaracja funkcji budowania pakietu
 
-#endif /* AX12A_H */
+#endif // AX12A_H
